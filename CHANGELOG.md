@@ -11,6 +11,10 @@ action itself to stay still.
 
 ## [Unreleased]
 
+### Fixed
+
+- On Windows runners without `unzip`, the release zip is extracted with PowerShell's `Expand-Archive`, which now gets native Windows paths. It was given Git Bash paths such as `/tmp/...`, could not open them, and every install failed.
+
 ## [0.1.1] - 2026-11-19
 
 ### Fixed
